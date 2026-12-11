@@ -46,12 +46,6 @@
 <br />
 <br />
 
-<div align="center" dir="auto">
-  <a href="https://github.com/MarcieL-Bezerra">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ricardoneves10&count_private=true&show_icons=true&theme=nightowl" style="max-width: 100%;"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ricardoneves10-&hide=Tex,Batchfile,PowerShell&layout=compact&langs_count=5&theme=nightowl"/>
-
-</a></div><a href="https://github.com/RicardoNeves10">
 
 
 [linkedin]: https://www.linkedin.com/in/ricardo-neves-546b4815b/
