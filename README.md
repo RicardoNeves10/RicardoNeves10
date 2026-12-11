@@ -53,6 +53,5 @@
 
 </a></div><a href="https://github.com/RicardoNeves10">
 
-![Snake animation](https://github.com/ricardoneves10/ricardoneves10/blob/output/github-contribution-grid-snake.svg)
 
 [linkedin]: https://www.linkedin.com/in/ricardo-neves-546b4815b/
