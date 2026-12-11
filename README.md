@@ -2,7 +2,7 @@
 
 ## 🧑‍🎓 Eu sou Desenvolvedor de Software
 
-- 🔭 "Desenvolvedor Backend com foco em Java e Spring Boot, construindo APIs RESTful com persistência de dados (Spring Data JPA / Hibernate).".
+- 🔭 Desenvolvedor Backend com foco em Java e Spring Boot, construindo APIs RESTful com persistência de dados (Spring Data JPA / Hibernate).
 - 🥅  Atualmente estou aprimorando minhas habilidades em Java, aprofundando meu conhecimento no Git e GitHub  🥰  Eu também estou aprendendo mais sobre API e AWS.
 
 
